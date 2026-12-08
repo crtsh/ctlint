@@ -3,7 +3,7 @@ module github.com/crtsh/ctlint
 go 1.26.0
 
 require (
-	github.com/crtsh/ccadb_data v1.20261204.70607
+	github.com/crtsh/ccadb_data v1.20261204.234137
 	github.com/crtsh/ctloglists v1.20261127.113000
 	github.com/google/certificate-transparency-go v1.4.0
 )
