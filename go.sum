@@ -1,5 +1,5 @@
-github.com/crtsh/ccadb_data v1.20261204.234137 h1:5zRJ/Wcqf0bC60ZK6Kfk0iVtr4YYgUKiSQVUqz9v1mI=
-github.com/crtsh/ccadb_data v1.20261204.234137/go.mod h1:7CKi+iUguHfFbeHyHN4vFuT1BPO4D+6dtu5nHPn3BTE=
+github.com/crtsh/ccadb_data v1.20261207.145308 h1:NAlPxHCoWHNAl8WQ2aqLH8Dt+lQ2pHvmYC9oJ7fzctE=
+github.com/crtsh/ccadb_data v1.20261207.145308/go.mod h1:7CKi+iUguHfFbeHyHN4vFuT1BPO4D+6dtu5nHPn3BTE=
 github.com/crtsh/ctloglists v1.20261127.113000 h1:QxVbQ29awUPWg8LboMygeircAQPHJY9QAcdBw9lb+L4=
 github.com/crtsh/ctloglists v1.20261127.113000/go.mod h1:f5b0NKoGPOkIuvn8xGFMrxlolQbw15/gKcvN2AwaDgg=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=
